@@ -1,1 +1,1 @@
-Welcome to the tinyrenderer wiki!
+Welcome to the wiki!
